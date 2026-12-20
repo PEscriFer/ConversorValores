@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Conversor de valores</string>
+
+    <!-- Pantalla principal -->
+    <string name="titulo">Conversor de valores</string>
+    <string name="etiqueta_valor">Introduce un valor:</string>
+    <string name="hint_valor">Por ejemplo: 25,5</string>
+    <string name="etiqueta_tipo">Tipo de conversión:</string>
+    <string name="radio_moneda">Moneda</string>
+    <string name="radio_tiempo">Tiempo</string>
+    <string name="radio_velocidad">Velocidad</string>
+    <string name="check_invertir">Invertir conversión</string>
+    <string name="etiqueta_decimales">Decimales del resultado:</string>
+    <string name="resultado_inicial">El resultado aparecerá aquí</string>
+    <!-- %1$s valor, %2$s unidad origen, %3$s resultado, %4$s unidad destino -->
+    <string name="formato_resultado">%1$s %2$s = %3$s %4$s</string>
+    <string name="descripcion_imagen">Icono del tipo de conversión</string>
+
+    <!-- Sentido de cada conversión (se muestran debajo del CheckBox) -->
+    <string name="sentido_moneda">Euros → Dólares</string>
+    <string name="sentido_moneda_inv">Dólares → Euros</string>
+    <string name="sentido_tiempo">Horas → Minutos</string>
+    <string name="sentido_tiempo_inv">Minutos → Horas</string>
+    <string name="sentido_velocidad">km/h → m/s</string>
+    <string name="sentido_velocidad_inv">m/s → km/h</string>
+
+    <!-- Unidades -->
+    <string name="unidad_euros">€</string>
+    <string name="unidad_dolares">$</string>
+    <string name="unidad_horas">h</string>
+    <string name="unidad_minutos">min</string>
+    <string name="unidad_kmh">km/h</string>
+    <string name="unidad_ms">m/s</string>
+
+    <!-- Botones -->
+    <string name="boton_calcular">Calcular</string>
+    <string name="boton_borrar">Borrar</string>
+    <string name="boton_guardar">Guardar</string>
+    <string name="boton_mostrar">Mostrar</string>
+
+    <!-- Lista desplegable (Spinner) de decimales -->
+    <string-array name="array_decimales">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <!-- Mensajes -->
+    <string name="titulo_error">Dato no válido</string>
+    <string name="error_vacio">El campo está vacío. Escribe un número antes de calcular.</string>
+    <string name="error_numero">«%1$s» no es un número válido. Usa solo cifras y, si hace falta, una coma o un punto decimal.</string>
+    <string name="error_sin_tipo">Selecciona un tipo de conversión.</string>
+    <string name="error_nada_guardar">Primero realiza una conversión con el botón Calcular.</string>
+    <string name="boton_aceptar">Aceptar</string>
+    <string name="msg_guardado">Conversión guardada</string>
+    <string name="titulo_guardada">Última conversión guardada</string>
+    <string name="msg_sin_guardar">Todavía no hay ninguna conversión guardada.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores por defecto que crea Android Studio -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta propia de la aplicación -->
+    <color name="azul_principal">#FF1565C0</color>
+    <color name="azul_oscuro">#FF0D47A1</color>
+    <color name="azul_claro">#FFE3F2FD</color>
+    <color name="naranja_acento">#FFFF8F00</color>
+    <color name="fondo_pantalla">#FFF5F7FA</color>
+    <color name="texto_principal">#FF212121</color>
+    <color name="texto_secundario">#FF616161</color>
+    <color name="rojo_borrar">#FFC62828</color>
+    <color name="verde_guardar">#FF2E7D32</color>
+</resources>

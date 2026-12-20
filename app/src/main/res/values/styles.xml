@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Estilos propios: separan el aspecto del contenido, como CSS en una web -->
+
+    <style name="TextoTitulo">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:background">@color/azul_principal</item>
+    </style>
+
+    <style name="TextoEtiqueta">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/texto_principal</item>
+        <item name="android:layout_marginTop">12dp</item>
+    </style>
+
+    <style name="TextoSentido">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">italic</item>
+        <item name="android:textColor">@color/azul_oscuro</item>
+    </style>
+
+    <style name="TextoResultado">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/azul_oscuro</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:background">@color/azul_claro</item>
+        <item name="android:layout_marginTop">16dp</item>
+    </style>
+
+    <style name="BotonApp" parent="Widget.Material3.Button">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/azul_principal</item>
+        <item name="android:layout_margin">4dp</item>
+    </style>
+
+    <!-- Herencia de estilos: solo cambia el color respecto a BotonApp -->
+    <style name="BotonApp.Borrar">
+        <item name="backgroundTint">@color/rojo_borrar</item>
+    </style>
+
+    <style name="BotonApp.Guardar">
+        <item name="backgroundTint">@color/verde_guardar</item>
+    </style>
+
+    <style name="BotonApp.Mostrar">
+        <item name="backgroundTint">@color/naranja_acento</item>
+    </style>
+</resources>

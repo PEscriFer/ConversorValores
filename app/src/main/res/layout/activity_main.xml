@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LAYOUT 1: LinearLayout vertical. Es la raíz: coloca el título arriba
+     y debajo la zona con scroll, uno detrás de otro. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <!-- Título de la aplicación -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/TextoTitulo"
+        android:text="@string/titulo" />
+
+    <!-- ScrollView: si la pantalla es pequeña o sale el teclado, se puede desplazar.
+         layout_weight="1" hace que ocupe todo el espacio que deja el título. -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Etiqueta y caja de texto para el valor -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/TextoEtiqueta"
+                android:layout_marginTop="0dp"
+                android:text="@string/etiqueta_valor" />
+
+            <EditText
+                android:id="@+id/etValor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/hint_valor"
+                android:inputType="text"
+                android:importantForAutofill="no"
+                android:minHeight="48dp" />
+
+            <!-- Grupo de RadioButton: solo se puede marcar uno a la vez -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/TextoEtiqueta"
+                android:text="@string/etiqueta_tipo" />
+
+            <RadioGroup
+                android:id="@+id/rgTipo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rbMoneda"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:checked="true"
+                    android:text="@string/radio_moneda" />
+
+                <RadioButton
+                    android:id="@+id/rbTiempo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/radio_tiempo" />
+
+                <RadioButton
+                    android:id="@+id/rbVelocidad"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/radio_velocidad" />
+            </RadioGroup>
+
+            <!-- LAYOUT 2: FrameLayout. Sirve para mostrar un único elemento:
+                 la imagen del tipo de conversión, centrada. -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:layout_marginTop="8dp">
+
+                <ImageView
+                    android:id="@+id/ivTipo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/descripcion_imagen"
+                    android:src="@drawable/ic_moneda" />
+            </FrameLayout>
+
+            <!-- CheckBox para invertir el sentido y texto que indica el sentido actual -->
+            <CheckBox
+                android:id="@+id/cbInvertir"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/check_invertir" />
+
+            <TextView
+                android:id="@+id/tvSentido"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/TextoSentido"
+                android:gravity="center"
+                android:text="@string/sentido_moneda" />
+
+            <!-- LinearLayout horizontal anidado: etiqueta y lista desplegable en la misma fila -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    style="@style/TextoEtiqueta"
+                    android:layout_marginTop="0dp"
+                    android:text="@string/etiqueta_decimales" />
+
+                <Spinner
+                    android:id="@+id/spDecimales"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:entries="@array/array_decimales" />
+            </LinearLayout>
+
+            <!-- Etiqueta donde se muestra el resultado -->
+            <TextView
+                android:id="@+id/tvResultado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/TextoResultado"
+                android:text="@string/resultado_inicial" />
+
+            <!-- LAYOUT 3: TableLayout. Coloca los 4 botones en una cuadrícula de 2x2.
+                 Cada TableRow es una fila; cada botón dentro de ella es una columna. -->
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <Button
+                        android:id="@+id/btnCalcular"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        style="@style/BotonApp"
+                        android:text="@string/boton_calcular" />
+
+                    <Button
+                        android:id="@+id/btnBorrar"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        style="@style/BotonApp.Borrar"
+                        android:text="@string/boton_borrar" />
+                </TableRow>
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <Button
+                        android:id="@+id/btnGuardar"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        style="@style/BotonApp.Guardar"
+                        android:text="@string/boton_guardar" />
+
+                    <Button
+                        android:id="@+id/btnMostrar"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        style="@style/BotonApp.Mostrar"
+                        android:text="@string/boton_mostrar" />
+                </TableRow>
+            </TableLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
